@@ -1,5 +1,7 @@
 **# Frontend Engineer Assignment**
 
+***
+
 
 • Based on the code below answer the following queries:
 
@@ -14,6 +16,8 @@
 
 *The wrappedListComponent returns a memoized components list. By memoized it states that it doesn't re-render unnecessarily that is if the component's props don't change it doesn't re-render.
 
+
+***
 
 
 
@@ -36,7 +40,8 @@
 * Defining a default prop as null is not recommended.
 ![image](https://user-images.githubusercontent.com/54469728/193467645-1b507387-199f-4bce-82cc-f5e2419ca38a.png)
 
-Correction :
+
+> Correction :
 
 items: [ { text: "Simrat", index: 1 }, { text: "Simrat Singh", index: 1 }, { text: "Simrat11911810", index: 1 } ] };
 
@@ -44,22 +49,29 @@ items: [ { text: "Simrat", index: 1 }, { text: "Simrat Singh", index: 1 }, { tex
 
 * OnClickHandler is basically being called as a function here which is why rendered color is always green as it takes value of index initially passed always, instead it should be called as a arrow function.
 ![image](https://user-images.githubusercontent.com/54469728/193467666-67cf8740-054a-4ee8-9c7d-1d397f3fd595.png)
-Correction :
+
+> Correction :
 
 onClick={()=>onClickHandler(index)}
+
+
+
+***
 
 
 
 **## 3. Please fix, optimize, and/or modify the component as much as you think is necessary.**
 
 
-- I applied two approaches
+I applied two approaches
 
 * 1st When clicked on list, the color of whole list will change.
 * 2nd when clicked on particular item of list, it will change the particular number item color.
 
 
 * 1st -
+
+Code Link - https://github.com/SIMRAT007/Steeleye_Frontend_Assignment
 
 ![image](https://user-images.githubusercontent.com/54469728/193467944-92276b64-4a0f-4528-b969-7cf72d1f19e4.png)
 
