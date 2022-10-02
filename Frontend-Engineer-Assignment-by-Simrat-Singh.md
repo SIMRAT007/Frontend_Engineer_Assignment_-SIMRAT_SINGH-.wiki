@@ -35,6 +35,7 @@
 
 * Defining a default prop as null is not recommended.
 ![image](https://user-images.githubusercontent.com/54469728/193467645-1b507387-199f-4bce-82cc-f5e2419ca38a.png)
+
 Correction :
 
 items: [ { text: "Simrat", index: 1 }, { text: "Simrat Singh", index: 1 }, { text: "Simrat11911810", index: 1 } ] };
